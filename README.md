@@ -1,0 +1,1 @@
+# https-github.com-MicrosoftLearning-mslearn-azure-ai.ja-jp
